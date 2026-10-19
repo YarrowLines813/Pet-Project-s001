@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ВСЕ ЧТО МОЖНО ВПИХНУТЬ В HTML</title>
+</head>
+<body>
+    
+    <header><h1 id="section1">Шапка</h1>
+        <nav><h2>Навигация</h2></nav>
+    </header>
+    <main>
+        <section><h1>Секции</h1></section>
+    </main>
+    <aside><h2>Боковая колонка</h2></aside>
+<footer><h1>Подвальчик</h1></footer>   
+<iframe width="560" height="315" src="https://www.youtube.com/watch?v=NpkgrxZWJhs" frameborder="0" allowfullscreen></iframe>
+<div id="box" class="on css" style="color:brown;" title="контейнер" data-info="custom";
+><h1>Это общие Атрибуты</h1></div>
+<h1>Заголовки</h1>
+<h2>Заголовки</h2>
+<h3>Заголовки</h3>
+<h4>Заголовки</h4>
+<h5>Заголовки</h5>
+<h6>Заголовки</h6>
+<!-- Горизонтальная линия -->
+ <hr>
+ <!-- Горизонтальная линия -->
+  <!--разрыв строки-->
+  <p>Первая строка<br> Второя строкаd</p>
+  <!--разрыв строки-->
+  <!--Выделение текста-->
+  <strong>Жирный</strong>
+  <em>Курсив</em>
+  <mark>ВЫделенный</mark>
+  <small>Мелкий текст</small>
+  <del>Зачёркнутый</del>
+  <ins>Подчёркнутый</ins>
+  <sub>
+Подстрочный
+  </sub>
+<sup>Надстрочный</sup>
+<code>CoD</code>
+<pre>Предварительно отформатированный текст
+  с сохранением пробелов
+    и переносов строк</pre>
+<br>
+<!--Списки-->
+<ul><!--Маркированный список-->
+    <li>1</li>
+    <li>2</li>
+    <li>3</li>
+</ul>
+<ol><!--нумерованный список-->
+    <li>1</li>
+</ol>
+
+<ol start="5"><!--Начать с определенного номера-->
+    <li>1</li>
+    <li>2</li>
+    <li>3</li>
+    <li>4</li>
+    <li>5</li>
+    <li>6</li>
+    <li>7</li>
+    <li>8</li>
+    <li>9</li>
+    <li>10</li>
+</ol>
+<ol type="A"><!--Изменить тип нумерации-->
+    <li>A</li>
+    <li>B</li>
+    <li>c</li>
+</ol>
+<br>
+<!--Список определений-->
+<dl>
+    <dt>Термин</dt>
+    <dd>Определение</dd>
+</dl>
+<br>
+<!--Вложенные списки в друг друга-->
+<ul>
+    <li>Элемент 1</li>
+    <li>Элемент 2
+        <ul>
+            <li></li>
+            <li>Вложенный элемент 2.2</li>
+        </ul>
+    </li>
+    <li>Элемент 3</li>
+</ul>
+<br>
+<!--Ссылки-->
+<a href="https://rutube.ru/video/451880fca0b9e94e5bb5a00ebe5f8b79/">Ссылка</a>
+<a href="https://example.com" target="_blank">Открытие в новой вкладке</a><!-- Открыть в новой вкладке -->
+<a href="https://example.com" title="Поситите сайт">Добавить подсказку</a><!-- Добавить подсказку -->
+<a href=""mailto:example@example.com">Отправаить на почту</a><!-- Ссылка на email -->
+<a href="tel:+1234567890">Позвонить</a><!-- Ссылка на телефон -->
+<!-- Ссылка на якорь (внутри страницы) -->
+<a href="#section1">Перейти к разделу 1</a>
+
+<!-- Якорь (место назначения) 
+<h2 id="section1">Раздел 1</h2> -->
+
+<a href="text.pdf" download>Скачать картинку</a><!-- Скачивание файла -->
+<br>
+
+<!--изображения-->
+<img src="https://i.ytimg.com/vi/nSWZVI7rHfA/maxresdefault.jpg" alt="MGE BRATOK"width=" 100px" height="100px">MGE
+<br>
+<!-- Изображение с заголовком -->
+ <figure>
+    <img src="https://avatars.mds.yandex.net/i?id=d2c60b802ea9e02bffc7eabd2b41137c_l-5500260-images-thumbs&n=13.jpg" width="200px" height="200px"> 
+    <figcaption>Ellen что-то просит</figcaption>
+</figure>
+<br>
+<!-- Изображение-ссылка -->
+<a href="Хьюстон.html">
+    <img src="https://avatars.mds.yandex.net/i?id=5894c085654814ae26020272657bc268_l-4979658-images-thumbs&n=13.jpg" width="100px" height="100px">
+</a>
+<br>
+<!-- Адаптивное изображение -->
+<picture>
+    <source media="(min-width: 650px)" srcset="img_large.jpg">
+    <source media="(min-width: 465px)" srcset="img_medium.jpg">
+    <img src="img_small.jpg" alt="Описание">
+</picture>
+
+</body>
+</html>
